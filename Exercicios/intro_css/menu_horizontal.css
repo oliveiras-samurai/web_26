@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    background: brown;
+}
+
+.fundo{
+    background-color: burlywood;
+    display: flex;
+    border: 1px solid brown;
+}
+.titulo{
+    background:brown;
+    display: flex;
+    height: 4vw;
+    width: 23vh;
+    font-size: 25px;
+    border-radius: 5px;
+    border: 1px ;
+    align-items: center;
+    justify-content: center;
+    margin: 20px;
+    text-decoration: none;
+}
+.menu{
+    display: flex;
+    justify-content: flex-start;
+    width: 100vw;
+    height: 20vh;
+    align-items: center;
+
+}

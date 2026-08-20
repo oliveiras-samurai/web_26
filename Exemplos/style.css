@@ -1,0 +1,35 @@
+body {
+    background-color: gray;
+
+}
+
+.titulo {
+    color: black;
+    font-family: sans-serif;
+    background-color: white;
+    border-radius: 20px;
+    width: 20%;
+    text-align: center;
+    border: 1px solid black;
+}
+
+/*: hover é quando o mouse passa por cima*/
+h1:hover {
+    color: blanchedalmond;
+}
+
+a {
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold; /*Negrito*/
+    text-shadow: brown 2px 5px;
+}
+
+.comeco {
+    width: 15%;
+    background: white;
+    color: black;
+    text-align: left;
+    border-radius: 20px;
+    border: 1px solid black;
+}

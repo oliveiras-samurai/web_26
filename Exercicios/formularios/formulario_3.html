@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Satisfação_do_cliente</title>
+</head>
+<body>
+<h1> PESQUISA DE SATISFAÇÃO DO CLIENTE </h1>
+<form action="" method="post">
+    <label>
+        Nome
+        <input name="form_nome" type="text" placeholder="Digite seu nome" required>
+    </label>
+    <br>
+    <br>
+    <label>
+        Empresa
+        <input name="form_empresa" type="text" placeholder="Digite o nome da empresa" required>
+    </label>
+    <br>
+    <br>
+    <label>Idade</label>
+    <br>
+    <label>
+        <input name="form_idade" value="1" type="radio" required>
+        10-20 anos
+    </label>
+    <label>
+        <input name="form_idade" value="2" type="radio">
+        20-30 anos
+    </label>
+    <label>
+        <input name="form_idade" value="3" type="radio">
+        40-50 anos
+    </label>
+    <label>
+        <input name="form_idade" value="4" type="radio">
+        50-80 anos
+    </label>
+    <br>
+    <br>
+    <label>
+        E-mail
+        <input name="form_email" type="text" placeholder="Digite seu email" required>
+    </label>
+    <br>
+    <br>
+    <label>
+        Telefone comercial
+        <input name="form_telefone_comercial" type="tel" pattern="[0-9]{3}-[0-9]{5}[0-9]{4}" placeholder="18-12345-6789" required>
+    </label>
+    <label>
+        Celular
+        <input name="form_telefone" type="tel" pattern="[0-9]{3}-[0-9]{5}[0-9]{4}" placeholder="18-12345-6789" required>
+    </label>
+    <br>
+    <br>
+    <label> Como vc avalia nossos serviçoes atualmente? </label>
+    <br>
+    <label>
+        <input name="form_avaliar" value="1" type="radio" required>
+        REGULAR
+    </label>
+    <label>
+        <input name="form_avaliar" value="2" type="radio">
+        BOM
+    </label>
+    <label>
+        <input name="form_avaliar" value="3" type="radio">
+        EXCELENTE
+    </label>
+    <br>
+    <br>
+    <label> Como vc avalia os serviços da área operacional? </label>
+    <br>
+    <label>
+        <input name="form_operacional" value="1" type="radio" required>
+        REGULAR
+    </label>
+    <label>
+        <input name="form_operacional" value="2" type="radio">
+        BOM
+    </label>
+    <label>
+        <input name="form_operacional" value="3" type="radio">
+        EXCELENTE
+    </label>
+    <br>
+    <br>
+    <label> Qual o nível de satisfação com o atendimento administrativo quando vc precisa? </label>
+    <br>
+    <label>
+        <input name="form_administrativo" value="1" type="radio" required>
+        POUCO SATISFATÓRIO
+    </label>
+    <label>
+        <input name="form_administrativo" value="2" type="radio">
+        SATISFATÓRIO
+    </label>
+    <label>
+        <input name="form_administrativo" value="3" type="radio">
+        MUITO SATISFATÓRIO
+    </label>
+    <br>
+    <br>
+    <label> Os profissionais lhe atendem de forma satisfatória </label>
+    <br>
+    <label>
+        <input name="form_profissionais" value="1" type="radio" required>
+        NÃO
+    </label>
+    <label>
+        <input name="form_profissionais" value="2" type="radio">
+        SIM
+    </label>
+    <br>
+    <br>
+    <label>
+        Vc tem alguma sugestão ou critica a fazer para cada vez mais melhorarmos nossos serviços?
+        <br>
+        <textarea name="form_sugestao" cols="50" rows="10"></textarea>
+    </label>
+    <br>
+    <button type="submit"> Enviar </button>
+    <button type="reset"> Redefinir </button>
+
+</form>
+</body>
+</html>

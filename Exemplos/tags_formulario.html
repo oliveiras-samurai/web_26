@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulário</title>
+<form action="" method="get">
+    <!--Exemplo 1 de label e input-->
+    <label>
+        Nome:
+        <!--O name deve começar com form_-->
+        <input name="form_nome" type="text" placeholder="Digite seu nome" required>
+    </label>
+    <br>
+    <br>
+<!--Exemplo 2 de label e input-->
+    <label for="input2">Sobrenome:</label>
+    <input id="input2" name="form_sobrenome" type="text" placeholder="EX: Oliveira">
+    <br>
+    <br>
+    <label>
+        Data de Nascimneto
+        <input name="form_data" type="date">
+    </label>
+    <br>
+    <br>
+    <label>
+        Senha
+        <input name="form_senha" type="password">
+    </label>
+    <br>
+    <br>
+    <label>
+        idade
+        <input name="form_idade" type="number">
+    </label>
+    <br>
+    <br>
+    <label>Qual o ano de sua escolaridade</label>
+    <br>
+    <!-- No input radio os names devem ser iguais -->
+    <label>
+        <input name="form_escolaridade" value="1" type="radio">
+        1 EM
+    </label>
+
+    <br>
+    <label>
+        <input name="form_escolaridade" value="2" type="radio">
+        2 EM
+    </label>
+
+    <br>
+    <label>
+        <input name="form_escolaridade" value="3" type="radio">
+        3 EM
+    </label>
+    <br>
+
+    <br>
+    <label>Qual sua carteira de motorista</label>
+    <br>
+    <label>
+        <input name="form_carro" type="checkbox">
+        Moto
+    </label>
+    <br>
+    <label>
+        <input name="form_carro" type="checkbox">
+        Carro
+    </label>
+    <br>
+    <label>
+        <input name="form_carro" type="checkbox">
+        Avião
+    </label>
+    <br>
+    <label>
+        <input name="form_carro" type="checkbox">
+        Caminhão
+    </label>
+    <br>
+    <label>
+        <input name="form_carro" type="checkbox">
+        Carreta
+    </label>
+    <br>
+    <br>
+    <label>
+        Comentário
+        <br>
+        <textarea name="form_comentario" rows="10" cols="50"></textarea>
+    </label>
+    <br>
+    <br>
+    <label>
+        Cidade
+        <select name="form_cidade">
+            <option value="guararapes"> Guararapes </option>
+            <option value="araçatuba"> Araçatuba </option>
+            <option value="valparaíso"> Valparaíso </option>
+        </select>
+    </label>
+    <br>
+
+
+
+
+    <!--Sempre vai ser submit para salvar-->
+    <button type="submit">Enviar</button>
+    <button type="reset">Limpar</button>
+</form>
+</body>
+</html>
+
+
